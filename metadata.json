@@ -1,0 +1,6 @@
+{
+  "name": "Daily Fitness Tracker",
+  "description": "A comprehensive daily fitness companion to track workouts, log water, count calories, and maintain active streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
